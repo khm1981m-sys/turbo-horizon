@@ -20,7 +20,7 @@
 
 راه ۲ (آنلاین): در تنظیمات گیت‌هاب وارد **Settings → Pages** شو، در بخش Branch گزینه `main` و پوشه `/ (root)` را انتخاب کن و Save را بزن. بعد از یکی دو دقیقه بازی روی این آدرس باز می‌شود:
 
-`https://khm1981m-sys.github.io/<نام-مخزن>/`
+`https://khm1981m-sys.github.io/turbo-horizon/`
 
 ## ویژگی‌ها
 
